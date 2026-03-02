@@ -1,0 +1,7 @@
+.required, .invalidEmail {
+    border-color: crimson;
+}
+
+.invalidEmail {
+    border-color: goldenrod;
+}

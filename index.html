@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles/main.css">
+    <script src="scripts/form-validation.js"></script>
+    <title>Document</title>
+</head>
+<body>
+    <h1>Validating HTML Forms with JavaScript</h1>
+    <nav></nav>
+
+    <h2>Contact Form</h2>
+
+    <form id="contactForm">
+        <label for="name">Name:</label><br>
+        <input type="text" id="name" name="name" class="required"><br>
+        <label for="phone">Phone:</label><br>
+        <input type="text" id="phone" name="phone" class="required"><br>
+        <label for="email">Email Address:</label><br>
+        <input type="email" id="email" name="email" class="required"><br>
+        <label for="msg">Message:</label><br>
+        <input type="text" id="msg" name="msg"><br>
+        <label for="mthd">Preferred Contact Method:</label><br>
+        <select id="mthd" name="contactMethod">
+            <option value="email">Email</option>
+            <option value="phone">Phone</option>
+        </select><br>
+        <input type="button" value="submit" onclick="isValid()"/>
+    </form>
+    <span id="missing-count"></span>
+
+
+</body>
+</html>
